@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Medizinische Akten-Chronologien (100 % lokal) – Dr. med. Johann Lieberwirth</title>
+<title>Befundchronik – Lokale medizinische Akten-Chronologien</title>
 <meta name="description" content="Lokales Offline-Programm für strukturierte medizinische Akten-Chronologien in BU-Verfahren, Arzthaftung, Personenschäden und medizinischen Gutachten. Keine Cloud, § 203 StGB / DSGVO / Schweizer DSG.">
 <style>
   :root {
@@ -42,7 +42,9 @@
     font-family: Georgia, "Times New Roman", serif;
     font-size: 20px; font-weight: 700; color: var(--ink); text-decoration: none; letter-spacing: -0.01em;
   }
-  .mast-meta { font-size: 12.5px; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
+  .mast-meta { font-size: 12.5px; color: var(--muted); }
+  .mast-meta a { color: var(--ink); text-decoration: none; font-weight: 600; border-bottom: 1px solid var(--rule); }
+  .mast-meta a:hover { color: var(--accent); border-bottom-color: var(--accent); }
   .mast-nav {
     display: flex; gap: 24px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--rule);
     font-size: 13.5px; flex-wrap: wrap;
@@ -166,8 +168,8 @@
 <div class="wrap">
   <header class="masthead">
     <div class="mast-top">
-      <a class="mast-brand" href="#">Dr. med. Johann Lieberwirth</a>
-      <span class="mast-meta">Arzt · Medizininformatik · Basel</span>
+      <a class="mast-brand" href="#">Befundchronik</a>
+      <span class="mast-meta">Ein Projekt von <a href="https://lieberwirth.org" target="_blank" rel="noopener">Dr. med. Johann Lieberwirth</a> · Arzt &amp; Medizininformatik, Basel</span>
     </div>
     <nav class="mast-nav">
       <a href="#einsatz">Einsatzbereiche</a>
@@ -271,7 +273,7 @@
   </section>
 
   <footer>
-    <div><strong>Dr. med. Johann Lieberwirth</strong> · Basel, Schweiz · <span id="mailText"></span></div>
+    <div><strong>Befundchronik</strong> · <a href="https://lieberwirth.org" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule);">Dr. med. Johann Lieberwirth</a>, Basel · <span id="mailText"></span></div>
     <div>Unverbindliche Projekt-Infoseite · Keine Cookies, kein Tracking, keine externen Skripte.</div>
   </footer>
 </div>
