@@ -295,7 +295,7 @@
   function openLightbox(s) { document.getElementById('lightboxImg').src = s; document.getElementById('lightbox').classList.add('open'); }
   document.addEventListener('keydown', e => { if (e.key === 'Escape') document.getElementById('lightbox').classList.remove('open'); });
   (function() {
-    const a = ['johann.lieberwirth', 'posteo.de'].join('@');
+    const a = ['befundchronik', 'lieberwirth.org'].join('@');
     document.getElementById('mailCta').href = 'mailto:' + a + '?subject=' + encodeURIComponent('Praxistest lokale Akten-Chronologie');
     document.getElementById('mailCta').textContent = a;
     document.getElementById('mailText').textContent = a;
